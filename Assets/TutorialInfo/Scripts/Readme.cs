@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 ﻿using System;
+=======
+using System;
+>>>>>>> 7a40049392de2cd2c09f23f442e999d43839c61e
 using UnityEngine;
 
 public class Readme : ScriptableObject

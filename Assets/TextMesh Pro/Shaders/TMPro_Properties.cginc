@@ -66,6 +66,14 @@ uniform float		_MaskID;
 uniform sampler2D	_MaskTex;
 uniform float4		_MaskCoord;
 uniform float4		_ClipRect;	// bottom left(x,y) : top right(z,w)
+<<<<<<< HEAD
+=======
+//uniform float		_MaskWipeControl;
+//uniform float		_MaskEdgeSoftness;
+//uniform fixed4		_MaskEdgeColor;
+//uniform bool		_MaskInverse;
+
+>>>>>>> 7a40049392de2cd2c09f23f442e999d43839c61e
 uniform float		_MaskSoftnessX;
 uniform float		_MaskSoftnessY;
 

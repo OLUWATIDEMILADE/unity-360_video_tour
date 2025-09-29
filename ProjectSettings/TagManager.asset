@@ -2,9 +2,14 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!78 &1
 TagManager:
+<<<<<<< HEAD
   serializedVersion: 3
   tags:
   - Room
+=======
+  serializedVersion: 2
+  tags: []
+>>>>>>> 7a40049392de2cd2c09f23f442e999d43839c61e
   layers:
   - Default
   - TransparentFX
@@ -12,7 +17,11 @@ TagManager:
   - 
   - Water
   - UI
+<<<<<<< HEAD
   - Hotspot
+=======
+  - 
+>>>>>>> 7a40049392de2cd2c09f23f442e999d43839c61e
   - 
   - 
   - 
@@ -42,6 +51,7 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+<<<<<<< HEAD
   - name: UI
     uniqueID: 1301793509
     locked: 0
@@ -54,3 +64,5 @@ TagManager:
   - Light Layer 5
   - Light Layer 6
   - Light Layer 7
+=======
+>>>>>>> 7a40049392de2cd2c09f23f442e999d43839c61e

@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 ﻿using System.Collections;
+=======
+using System.Collections;
+>>>>>>> 7a40049392de2cd2c09f23f442e999d43839c61e
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEditor;
@@ -10,17 +14,24 @@ using System.Reflection;
 [InitializeOnLoad]
 public class ReadmeEditor : Editor
 {
+<<<<<<< HEAD
     static string s_ShowedReadmeSessionStateName = "ReadmeEditor.showedReadme";
     
     static string s_ReadmeSourceDirectory = "Assets/TutorialInfo";
 
     const float k_Space = 16f;
+=======
+    static string kShowedReadmeSessionStateName = "ReadmeEditor.showedReadme";
+
+    static float kSpace = 16f;
+>>>>>>> 7a40049392de2cd2c09f23f442e999d43839c61e
 
     static ReadmeEditor()
     {
         EditorApplication.delayCall += SelectReadmeAutomatically;
     }
 
+<<<<<<< HEAD
     static void RemoveTutorial()
     {
         if (EditorUtility.DisplayDialog("Remove Readme Assets",
@@ -57,6 +68,14 @@ public class ReadmeEditor : Editor
         {
             var readme = SelectReadme();
             SessionState.SetBool(s_ShowedReadmeSessionStateName, true);
+=======
+    static void SelectReadmeAutomatically()
+    {
+        if (!SessionState.GetBool(kShowedReadmeSessionStateName, false))
+        {
+            var readme = SelectReadme();
+            SessionState.SetBool(kShowedReadmeSessionStateName, true);
+>>>>>>> 7a40049392de2cd2c09f23f442e999d43839c61e
 
             if (readme && !readme.loadedLayout)
             {
@@ -74,6 +93,10 @@ public class ReadmeEditor : Editor
         method.Invoke(null, new object[] { Path.Combine(Application.dataPath, "TutorialInfo/Layout.wlt"), false });
     }
 
+<<<<<<< HEAD
+=======
+    [MenuItem("Tutorial/Show Tutorial Instructions")]
+>>>>>>> 7a40049392de2cd2c09f23f442e999d43839c61e
     static Readme SelectReadme()
     {
         var ids = AssetDatabase.FindAssets("Readme t:Readme");
@@ -101,6 +124,7 @@ public class ReadmeEditor : Editor
 
         GUILayout.BeginHorizontal("In BigTitle");
         {
+<<<<<<< HEAD
             if (readme.icon != null)
             {
                 GUILayout.Space(k_Space);
@@ -116,6 +140,10 @@ public class ReadmeEditor : Editor
             }
             GUILayout.EndVertical();
             GUILayout.FlexibleSpace();
+=======
+            GUILayout.Label(readme.icon, GUILayout.Width(iconWidth), GUILayout.Height(iconWidth));
+            GUILayout.Label(readme.title, TitleStyle);
+>>>>>>> 7a40049392de2cd2c09f23f442e999d43839c61e
         }
         GUILayout.EndHorizontal();
     }
@@ -131,12 +159,18 @@ public class ReadmeEditor : Editor
             {
                 GUILayout.Label(section.heading, HeadingStyle);
             }
+<<<<<<< HEAD
 
+=======
+>>>>>>> 7a40049392de2cd2c09f23f442e999d43839c61e
             if (!string.IsNullOrEmpty(section.text))
             {
                 GUILayout.Label(section.text, BodyStyle);
             }
+<<<<<<< HEAD
 
+=======
+>>>>>>> 7a40049392de2cd2c09f23f442e999d43839c61e
             if (!string.IsNullOrEmpty(section.linkText))
             {
                 if (LinkLabel(new GUIContent(section.linkText)))
@@ -144,6 +178,7 @@ public class ReadmeEditor : Editor
                     Application.OpenURL(section.url);
                 }
             }
+<<<<<<< HEAD
 
             GUILayout.Space(k_Space);
         }
@@ -151,11 +186,15 @@ public class ReadmeEditor : Editor
         if (GUILayout.Button("Remove Readme Assets", ButtonStyle))
         {
             RemoveTutorial();
+=======
+            GUILayout.Space(kSpace);
+>>>>>>> 7a40049392de2cd2c09f23f442e999d43839c61e
         }
     }
 
     bool m_Initialized;
 
+<<<<<<< HEAD
     GUIStyle LinkStyle
     {
         get { return m_LinkStyle; }
@@ -195,6 +234,19 @@ public class ReadmeEditor : Editor
 
     [SerializeField]
     GUIStyle m_ButtonStyle;
+=======
+    GUIStyle LinkStyle { get { return m_LinkStyle; } }
+    [SerializeField] GUIStyle m_LinkStyle;
+
+    GUIStyle TitleStyle { get { return m_TitleStyle; } }
+    [SerializeField] GUIStyle m_TitleStyle;
+
+    GUIStyle HeadingStyle { get { return m_HeadingStyle; } }
+    [SerializeField] GUIStyle m_HeadingStyle;
+
+    GUIStyle BodyStyle { get { return m_BodyStyle; } }
+    [SerializeField] GUIStyle m_BodyStyle;
+>>>>>>> 7a40049392de2cd2c09f23f442e999d43839c61e
 
     void Init()
     {
@@ -203,25 +255,37 @@ public class ReadmeEditor : Editor
         m_BodyStyle = new GUIStyle(EditorStyles.label);
         m_BodyStyle.wordWrap = true;
         m_BodyStyle.fontSize = 14;
+<<<<<<< HEAD
         m_BodyStyle.richText = true;
+=======
+>>>>>>> 7a40049392de2cd2c09f23f442e999d43839c61e
 
         m_TitleStyle = new GUIStyle(m_BodyStyle);
         m_TitleStyle.fontSize = 26;
 
         m_HeadingStyle = new GUIStyle(m_BodyStyle);
+<<<<<<< HEAD
         m_HeadingStyle.fontStyle = FontStyle.Bold;
+=======
+>>>>>>> 7a40049392de2cd2c09f23f442e999d43839c61e
         m_HeadingStyle.fontSize = 18;
 
         m_LinkStyle = new GUIStyle(m_BodyStyle);
         m_LinkStyle.wordWrap = false;
+<<<<<<< HEAD
 
+=======
+>>>>>>> 7a40049392de2cd2c09f23f442e999d43839c61e
         // Match selection color which works nicely for both light and dark skins
         m_LinkStyle.normal.textColor = new Color(0x00 / 255f, 0x78 / 255f, 0xDA / 255f, 1f);
         m_LinkStyle.stretchWidth = false;
 
+<<<<<<< HEAD
         m_ButtonStyle = new GUIStyle(EditorStyles.miniButton);
         m_ButtonStyle.fontStyle = FontStyle.Bold;
 
+=======
+>>>>>>> 7a40049392de2cd2c09f23f442e999d43839c61e
         m_Initialized = true;
     }
 

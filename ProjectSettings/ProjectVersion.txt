@@ -1,2 +1,7 @@
+<<<<<<< HEAD
 m_EditorVersion: 6000.0.44f1
 m_EditorVersionWithRevision: 6000.0.44f1 (101c91f3a8fb)
+=======
+m_EditorVersion: 2021.3.45f1
+m_EditorVersionWithRevision: 2021.3.45f1 (0da89fac8e79)
+>>>>>>> 7a40049392de2cd2c09f23f442e999d43839c61e

@@ -6,6 +6,7 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+<<<<<<< HEAD
     path: Assets/Scenes/WelcomeScene.unity
     guid: ff542d27a5ab2c84ab7d3feacbb1e93c
   - enabled: 1
@@ -21,3 +22,10 @@ EditorBuildSettings:
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: f74d2a521b8d483459923ad5d76f7aef, type: 2}
     com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 01b1538197ac9b847885ed28d6141589, type: 2}
   m_UseUCBPForAssetBundles: 0
+=======
+    path: Assets/Scenes/SampleScene.unity
+    guid: d1c3109bdb54ad54c8a2b2838528e640
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 5af5c0d3b20999a41b988cfa3a0dcc74, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: bfcc6102e9b084443ae0ddef36abd98f, type: 2}
+>>>>>>> 7a40049392de2cd2c09f23f442e999d43839c61e

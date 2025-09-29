@@ -19,7 +19,11 @@ MonoBehaviour:
   DashSupport: 1
   LowOverheadMode: 0
   OptimizeBufferDiscards: 1
+<<<<<<< HEAD
   PhaseSync: 1
+=======
+  PhaseSync: 0
+>>>>>>> 7a40049392de2cd2c09f23f442e999d43839c61e
   SymmetricProjection: 1
   SubsampledLayout: 0
   FoveatedRenderingMethod: 0
@@ -27,6 +31,7 @@ MonoBehaviour:
   LateLatchingDebug: 0
   EnableTrackingOriginStageMode: 0
   SpaceWarp: 0
+<<<<<<< HEAD
   TargetQuest2: 1
   TargetQuestPro: 0
   TargetQuest3: 0
@@ -34,3 +39,9 @@ MonoBehaviour:
   SystemSplashScreen: {fileID: 0}
   UseStickControlThumbsticks: 0
   OptimizeMultiviewRenderRegions: 0
+=======
+  TargetQuest: 1
+  TargetQuest2: 1
+  TargetQuestPro: 0
+  SystemSplashScreen: {fileID: 0}
+>>>>>>> 7a40049392de2cd2c09f23f442e999d43839c61e
